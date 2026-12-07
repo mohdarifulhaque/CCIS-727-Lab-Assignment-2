@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Ariful_Haque_CV_Benchmarking"
+version = "1.0.0"
+description = "One-call benchmark of classical ML and neural-network image classifiers (LR, DT, RF, SVM, MLP, CNN) on folder, CSV, JSON/JSONL or array datasets."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mohd Ariful Haque" }]
+keywords = ["computer vision", "image classification", "benchmark", "scikit-learn", "pytorch", "cnn"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scikit-learn>=1.2",
+    "opencv-python-headless>=4.7",
+    "matplotlib>=3.6",
+    "torch>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build", "twine"]
+
+[project.urls]
+Homepage = "https://github.com/mohdarifulhaque/CCIS-727-Lab-Assignment-2"
+Repository = "https://github.com/mohdarifulhaque/CCIS-727-Lab-Assignment-2"
+"PyPI" = "https://pypi.org/project/Ariful_Haque_CV_Benchmarking/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

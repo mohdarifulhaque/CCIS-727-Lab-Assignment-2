@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Build artifacts (rebuild with `python -m build` before `twine upload`)
+build/
+dist/
+
+# Downloaded demo datasets (re-downloaded automatically by the examples)
+examples/data/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Benchmark output written when running from the repo root
+/benchmark_results/
