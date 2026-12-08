@@ -1,0 +1,223 @@
+{
+  "package_information": {
+    "name": "Ariful_Haque_CV_Benchmarking",
+    "version": "1.0.0"
+  },
+  "run_started_utc": "2026-10-11T00:21:56.060159+00:00",
+  "run_finished_utc": "2026-10-11T00:26:18.169029+00:00",
+  "public_arguments": {
+    "dataset": "../../examples/data/cifar10_subset/labels.csv",
+    "dataset_type": "csv",
+    "target_labels": "class_name",
+    "color_mode": "rgb"
+  },
+  "internal_settings": {
+    "image_size": 64,
+    "resize_method": "aspect-preserving resize + centred zero padding (letterbox)",
+    "pixel_range": [
+      0.0,
+      1.0
+    ],
+    "random_seed": 42,
+    "test_size": 0.2,
+    "stratified_split": true,
+    "data_augmentation": false,
+    "scaler": "StandardScaler fitted on training data only (LR, SVM, Neural Network)",
+    "ranking": "Macro F1 descending, ties -> lower inference time",
+    "zero_division": 0,
+    "output_directory": "benchmark_results"
+  },
+  "models": {
+    "Logistic Regression": {
+      "type": "Pipeline",
+      "steps": [
+        {
+          "name": "scaler",
+          "class": "StandardScaler",
+          "params": {
+            "copy": true,
+            "with_mean": true,
+            "with_std": true
+          }
+        },
+        {
+          "name": "classifier",
+          "class": "LogisticRegression",
+          "params": {
+            "C": 1.0,
+            "class_weight": null,
+            "dual": false,
+            "fit_intercept": true,
+            "intercept_scaling": 1,
+            "l1_ratio": 0.0,
+            "max_iter": 1000,
+            "n_jobs": null,
+            "penalty": "deprecated",
+            "random_state": 42,
+            "solver": "lbfgs",
+            "tol": 0.0001,
+            "verbose": 0,
+            "warm_start": false
+          }
+        }
+      ]
+    },
+    "Decision Tree": {
+      "type": "DecisionTreeClassifier",
+      "params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "Random Forest": {
+      "type": "RandomForestClassifier",
+      "params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "SVM": {
+      "type": "Pipeline",
+      "steps": [
+        {
+          "name": "scaler",
+          "class": "StandardScaler",
+          "params": {
+            "copy": true,
+            "with_mean": true,
+            "with_std": true
+          }
+        },
+        {
+          "name": "classifier",
+          "class": "SVC",
+          "params": {
+            "C": 1.0,
+            "break_ties": false,
+            "cache_size": 200,
+            "class_weight": null,
+            "coef0": 0.0,
+            "decision_function_shape": "ovr",
+            "degree": 3,
+            "gamma": "scale",
+            "kernel": "rbf",
+            "max_iter": -1,
+            "probability": "deprecated",
+            "random_state": 42,
+            "shrinking": true,
+            "tol": 0.001,
+            "verbose": false
+          }
+        }
+      ]
+    },
+    "Neural Network": {
+      "type": "Pipeline",
+      "steps": [
+        {
+          "name": "scaler",
+          "class": "StandardScaler",
+          "params": {
+            "copy": true,
+            "with_mean": true,
+            "with_std": true
+          }
+        },
+        {
+          "name": "classifier",
+          "class": "MLPClassifier",
+          "params": {
+            "activation": "relu",
+            "alpha": 0.0001,
+            "batch_size": "auto",
+            "beta_1": 0.9,
+            "beta_2": 0.999,
+            "early_stopping": true,
+            "epsilon": 1e-08,
+            "hidden_layer_sizes": [
+              128,
+              64
+            ],
+            "learning_rate": "constant",
+            "learning_rate_init": 0.001,
+            "max_fun": 15000,
+            "max_iter": 100,
+            "momentum": 0.9,
+            "n_iter_no_change": 10,
+            "nesterovs_momentum": true,
+            "power_t": 0.5,
+            "random_state": 42,
+            "shuffle": true,
+            "solver": "adam",
+            "tol": 0.0001,
+            "validation_fraction": 0.1,
+            "verbose": false,
+            "warm_start": false
+          }
+        }
+      ]
+    },
+    "Simple CNN": {
+      "framework": "PyTorch 2.14.1+cu130",
+      "device": "cpu",
+      "architecture": [
+        "Input(C x 64 x 64)",
+        "Conv2D(32, 3x3) + ReLU",
+        "MaxPool2D(2x2)",
+        "Conv2D(64, 3x3) + ReLU",
+        "MaxPool2D(2x2)",
+        "Flatten",
+        "Dense(128) + ReLU",
+        "Dropout(0.3)",
+        "Dense(n_classes) + Softmax"
+      ],
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "loss": "CrossEntropyLoss",
+      "max_epochs": 20,
+      "batch_size": 32,
+      "early_stopping_patience": 3,
+      "early_stopping_monitor": "val_loss (restore best weights)",
+      "validation_fraction_of_training": 0.1,
+      "pretrained": false,
+      "data_augmentation": false,
+      "random_seed": 42
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.44-fc-v114-x86_64-with-glibc2.39",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "torch": "PyTorch 2.14.1+cu130"
+  }
+}

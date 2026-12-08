@@ -1,0 +1,601 @@
+sample_index,source,true_label,pred_logistic_regression,pred_decision_tree,pred_random_forest,pred_svm,pred_neural_network,pred_simple_cnn
+3,array[3],Coat,Coat,Pullover,Pullover,Coat,Coat,Coat
+7,array[7],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+8,array[8],Dress,Shirt,Shirt,Dress,Dress,Shirt,Shirt
+14,array[14],Sneaker,Sneaker,Ankle boot,Ankle boot,Ankle boot,Sneaker,Ankle boot
+15,array[15],Shirt,Shirt,Coat,Coat,Shirt,Shirt,Shirt
+17,array[17],Pullover,Pullover,Coat,Coat,Pullover,Pullover,Coat
+23,array[23],Dress,Coat,Coat,Dress,Dress,Coat,Coat
+24,array[24],Ankle boot,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+25,array[25],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+26,array[26],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+30,array[30],Dress,T-shirt/top,Dress,Dress,Dress,Dress,Trouser
+33,array[33],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+35,array[35],Pullover,Pullover,Shirt,Pullover,Pullover,Pullover,Pullover
+36,array[36],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+43,array[43],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Coat
+51,array[51],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+52,array[52],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+68,array[68],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+71,array[71],Pullover,Coat,Pullover,Coat,Coat,Coat,Coat
+77,array[77],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+78,array[78],Bag,Bag,Sneaker,Bag,Bag,Bag,Bag
+87,array[87],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+95,array[95],Shirt,Pullover,Pullover,T-shirt/top,T-shirt/top,Pullover,T-shirt/top
+99,array[99],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+103,array[103],Bag,Bag,Shirt,Bag,Bag,Bag,Bag
+106,array[106],Sneaker,Sneaker,Sneaker,Ankle boot,Ankle boot,Sneaker,Ankle boot
+111,array[111],Coat,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+112,array[112],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+114,array[114],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+118,array[118],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+127,array[127],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+132,array[132],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+133,array[133],Shirt,Dress,Shirt,Dress,Dress,Pullover,Dress
+135,array[135],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+141,array[141],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+153,array[153],Coat,Pullover,Bag,Coat,Coat,Coat,Coat
+155,array[155],Dress,Dress,Coat,Dress,Dress,Dress,Dress
+158,array[158],Shirt,Pullover,T-shirt/top,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+163,array[163],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+173,array[173],Coat,Coat,Coat,Coat,Coat,Pullover,Coat
+180,array[180],Coat,Coat,Bag,Coat,Coat,Coat,Coat
+182,array[182],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+194,array[194],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+206,array[206],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+214,array[214],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+215,array[215],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+223,array[223],Sneaker,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+227,array[227],Bag,Bag,Coat,Bag,Bag,Bag,Bag
+228,array[228],Ankle boot,Ankle boot,Sandal,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+230,array[230],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+232,array[232],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+241,array[241],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+262,array[262],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+269,array[269],Shirt,Pullover,Pullover,Coat,Coat,Shirt,Shirt
+270,array[270],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+272,array[272],Pullover,Coat,Pullover,Pullover,Pullover,Coat,Pullover
+279,array[279],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+281,array[281],Dress,Dress,T-shirt/top,Dress,Dress,Dress,Dress
+283,array[283],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+290,array[290],Sandal,Sneaker,Bag,Ankle boot,Sneaker,Sneaker,Ankle boot
+292,array[292],Sandal,Sandal,Ankle boot,Sandal,Sandal,Sandal,Sandal
+295,array[295],T-shirt/top,T-shirt/top,T-shirt/top,Shirt,Dress,T-shirt/top,T-shirt/top
+298,array[298],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+306,array[306],Shirt,Coat,Coat,Coat,Shirt,Coat,Shirt
+307,array[307],Shirt,Dress,Coat,Trouser,Dress,Dress,T-shirt/top
+309,array[309],Dress,Dress,T-shirt/top,Dress,Dress,T-shirt/top,T-shirt/top
+315,array[315],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+323,array[323],Dress,Shirt,T-shirt/top,Shirt,Dress,Dress,Dress
+324,array[324],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+338,array[338],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+349,array[349],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+351,array[351],Bag,Bag,T-shirt/top,Bag,Bag,Bag,Bag
+360,array[360],T-shirt/top,Shirt,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+383,array[383],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+384,array[384],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+385,array[385],Shirt,Shirt,Coat,Shirt,Shirt,Coat,Shirt
+395,array[395],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+399,array[399],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+400,array[400],Shirt,Coat,Shirt,Coat,Coat,Coat,Shirt
+406,array[406],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+407,array[407],Coat,Coat,Pullover,Coat,Coat,Coat,Coat
+408,array[408],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+409,array[409],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+410,array[410],Dress,Coat,Coat,Dress,Dress,Dress,Coat
+412,array[412],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+415,array[415],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+421,array[421],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+426,array[426],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+427,array[427],Shirt,Shirt,Pullover,Shirt,Shirt,Shirt,Shirt
+437,array[437],Bag,Bag,Shirt,Bag,Bag,Bag,Bag
+438,array[438],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+450,array[450],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+454,array[454],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+463,array[463],Pullover,Coat,Pullover,Coat,Coat,Coat,Coat
+467,array[467],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+472,array[472],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+476,array[476],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+483,array[483],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+486,array[486],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+494,array[494],Shirt,T-shirt/top,Pullover,Pullover,T-shirt/top,T-shirt/top,T-shirt/top
+496,array[496],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+498,array[498],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+499,array[499],Pullover,Pullover,Coat,Pullover,Coat,Pullover,Pullover
+501,array[501],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+507,array[507],Sandal,Sandal,Ankle boot,Sandal,Sandal,Sandal,Sandal
+510,array[510],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+512,array[512],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Bag,Ankle boot,Ankle boot
+517,array[517],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+531,array[531],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+532,array[532],Pullover,Coat,Pullover,Pullover,Pullover,Coat,Pullover
+533,array[533],Sneaker,Sandal,Sandal,Sandal,Sandal,Sandal,Sneaker
+534,array[534],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+535,array[535],Sandal,Sandal,Sandal,Sandal,Sneaker,Sandal,Sandal
+536,array[536],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+538,array[538],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+540,array[540],Sandal,Sandal,Sneaker,Sneaker,Sneaker,Sandal,Sneaker
+544,array[544],Dress,Dress,Coat,Dress,Dress,Dress,Dress
+548,array[548],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+549,array[549],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+552,array[552],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+556,array[556],Dress,T-shirt/top,Dress,Dress,Dress,Dress,Dress
+559,array[559],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+561,array[561],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+562,array[562],Coat,Pullover,Coat,Coat,Coat,Coat,Shirt
+570,array[570],T-shirt/top,T-shirt/top,T-shirt/top,Dress,Dress,Dress,Dress
+580,array[580],Bag,Shirt,Shirt,Dress,Dress,Dress,Bag
+584,array[584],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+588,array[588],Pullover,Coat,Dress,Coat,Coat,Coat,Coat
+590,array[590],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+592,array[592],Shirt,Shirt,Shirt,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+594,array[594],Sneaker,Sneaker,Sandal,Sneaker,Sneaker,Sneaker,Sneaker
+597,array[597],Sneaker,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+598,array[598],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+602,array[602],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+606,array[606],Dress,T-shirt/top,Dress,Dress,Dress,Dress,Dress
+612,array[612],Coat,Dress,Dress,Coat,Dress,Dress,Dress
+617,array[617],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+630,array[630],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+633,array[633],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+654,array[654],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+655,array[655],Sneaker,Sneaker,Sandal,Sneaker,Sneaker,Sneaker,Sneaker
+663,array[663],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+669,array[669],T-shirt/top,T-shirt/top,Dress,Dress,Dress,Dress,T-shirt/top
+678,array[678],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+680,array[680],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+687,array[687],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+688,array[688],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+705,array[705],Coat,Pullover,Coat,Coat,Coat,Coat,Coat
+715,array[715],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+719,array[719],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+720,array[720],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+739,array[739],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+741,array[741],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+761,array[761],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+766,array[766],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+767,array[767],Coat,Coat,Dress,Dress,Dress,Coat,Coat
+774,array[774],Shirt,Pullover,Shirt,Pullover,Pullover,Pullover,Pullover
+777,array[777],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+779,array[779],Pullover,Coat,Shirt,Pullover,Coat,Coat,Shirt
+788,array[788],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+791,array[791],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+792,array[792],T-shirt/top,Shirt,T-shirt/top,Pullover,Pullover,T-shirt/top,Shirt
+793,array[793],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+796,array[796],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+797,array[797],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+811,array[811],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+820,array[820],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+822,array[822],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+828,array[828],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+833,array[833],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+839,array[839],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+843,array[843],Dress,Bag,Dress,Dress,Dress,Dress,Dress
+853,array[853],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+854,array[854],T-shirt/top,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+855,array[855],Pullover,Coat,Shirt,Coat,Coat,Coat,Shirt
+858,array[858],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+862,array[862],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+863,array[863],Shirt,Bag,Bag,Bag,Bag,Bag,Bag
+865,array[865],Pullover,Coat,Shirt,Shirt,Shirt,Coat,Coat
+872,array[872],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+873,array[873],Ankle boot,Sneaker,Sneaker,Ankle boot,Sneaker,Sneaker,Ankle boot
+875,array[875],Shirt,Dress,Dress,Dress,Dress,Dress,T-shirt/top
+876,array[876],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+877,array[877],Sneaker,Sandal,Sandal,Sneaker,Sneaker,Sneaker,Sneaker
+887,array[887],Pullover,Pullover,Pullover,Pullover,Pullover,Shirt,Pullover
+889,array[889],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+891,array[891],Pullover,Pullover,Coat,Pullover,Pullover,Pullover,Pullover
+902,array[902],Shirt,Bag,Pullover,Shirt,Pullover,Pullover,Shirt
+904,array[904],Pullover,Pullover,Coat,Pullover,Pullover,Pullover,Pullover
+910,array[910],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+929,array[929],T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+935,array[935],Ankle boot,Shirt,Sandal,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+936,array[936],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+941,array[941],Sneaker,Sandal,Bag,Sneaker,Sneaker,Sandal,Sneaker
+945,array[945],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+946,array[946],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+948,array[948],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+951,array[951],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+953,array[953],Pullover,Pullover,Coat,Pullover,Pullover,Pullover,Pullover
+958,array[958],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+961,array[961],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+963,array[963],T-shirt/top,T-shirt/top,Dress,Dress,Dress,Dress,Dress
+965,array[965],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+970,array[970],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+972,array[972],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+973,array[973],Sneaker,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+975,array[975],T-shirt/top,Shirt,Shirt,Shirt,T-shirt/top,Shirt,Shirt
+978,array[978],Pullover,Shirt,Pullover,Pullover,Pullover,Pullover,Dress
+990,array[990],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+997,array[997],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1010,array[1010],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1013,array[1013],Shirt,Shirt,Coat,Shirt,Shirt,Shirt,Shirt
+1023,array[1023],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1025,array[1025],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+1040,array[1040],T-shirt/top,Pullover,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1045,array[1045],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1050,array[1050],Sneaker,Sandal,Sneaker,Sneaker,Sneaker,Sandal,Sneaker
+1053,array[1053],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1055,array[1055],Ankle boot,Ankle boot,Sneaker,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1059,array[1059],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1064,array[1064],Pullover,Coat,Coat,Coat,Coat,Coat,Coat
+1071,array[1071],T-shirt/top,T-shirt/top,Dress,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1072,array[1072],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1075,array[1075],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1078,array[1078],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1082,array[1082],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1090,array[1090],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1095,array[1095],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1098,array[1098],Sneaker,Sneaker,Sandal,Ankle boot,Ankle boot,Sneaker,Sneaker
+1100,array[1100],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1103,array[1103],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1110,array[1110],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1122,array[1122],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1133,array[1133],Shirt,Shirt,Bag,Bag,Shirt,Shirt,Bag
+1134,array[1134],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1139,array[1139],Pullover,Coat,Coat,Coat,Coat,Coat,Coat
+1141,array[1141],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1143,array[1143],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1146,array[1146],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1152,array[1152],Coat,T-shirt/top,Coat,Coat,Shirt,Coat,Dress
+1154,array[1154],Shirt,T-shirt/top,Shirt,Bag,Bag,Shirt,T-shirt/top
+1155,array[1155],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1161,array[1161],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1164,array[1164],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1167,array[1167],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1193,array[1193],Pullover,Pullover,Coat,Pullover,Pullover,Pullover,Pullover
+1201,array[1201],Pullover,Shirt,Pullover,Pullover,Pullover,Shirt,Pullover
+1202,array[1202],Trouser,Dress,Shirt,Shirt,Dress,Dress,Dress
+1221,array[1221],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1225,array[1225],Sandal,Bag,Sandal,Sandal,Sandal,Bag,Sandal
+1227,array[1227],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1228,array[1228],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1229,array[1229],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1232,array[1232],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,T-shirt/top
+1239,array[1239],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1242,array[1242],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1249,array[1249],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+1251,array[1251],Shirt,Coat,Pullover,Coat,Pullover,Pullover,Shirt
+1256,array[1256],Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal,Sandal
+1261,array[1261],Sneaker,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1271,array[1271],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1272,array[1272],T-shirt/top,T-shirt/top,Dress,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1280,array[1280],Shirt,Coat,Coat,Coat,Shirt,Shirt,Shirt
+1284,array[1284],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+1297,array[1297],Sneaker,Sneaker,Ankle boot,Sneaker,Sneaker,Sneaker,Sneaker
+1300,array[1300],Dress,Dress,T-shirt/top,Dress,Dress,Dress,Dress
+1301,array[1301],Coat,Pullover,Coat,Coat,Coat,Pullover,Pullover
+1304,array[1304],Coat,Coat,Coat,Pullover,Pullover,Coat,Coat
+1305,array[1305],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1307,array[1307],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1309,array[1309],Dress,Dress,Trouser,Dress,Dress,Dress,Dress
+1330,array[1330],T-shirt/top,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1335,array[1335],Shirt,Shirt,Shirt,T-shirt/top,T-shirt/top,Shirt,Shirt
+1336,array[1336],Sandal,Sandal,Bag,Bag,Sandal,Sandal,Sandal
+1344,array[1344],Trouser,Pullover,T-shirt/top,Trouser,Trouser,Trouser,Trouser
+1349,array[1349],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1350,array[1350],Coat,Shirt,Shirt,Coat,Coat,Coat,Shirt
+1356,array[1356],Coat,Shirt,Pullover,Shirt,Shirt,Coat,Shirt
+1358,array[1358],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1360,array[1360],T-shirt/top,Dress,T-shirt/top,Dress,Dress,Dress,Dress
+1364,array[1364],Coat,Shirt,Coat,Coat,Coat,Shirt,Coat
+1366,array[1366],Ankle boot,Sneaker,Sandal,Sneaker,Ankle boot,Sneaker,Sneaker
+1382,array[1382],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1386,array[1386],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1392,array[1392],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1393,array[1393],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1394,array[1394],Coat,Shirt,Sneaker,Shirt,Shirt,Shirt,Shirt
+1395,array[1395],Shirt,Bag,Bag,Bag,Shirt,Shirt,Shirt
+1396,array[1396],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1399,array[1399],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1407,array[1407],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1408,array[1408],Ankle boot,Sneaker,Sneaker,Ankle boot,Ankle boot,Sneaker,Ankle boot
+1412,array[1412],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1413,array[1413],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1414,array[1414],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1417,array[1417],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1419,array[1419],Trouser,Trouser,Coat,Trouser,Trouser,Trouser,Trouser
+1425,array[1425],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1431,array[1431],Ankle boot,Sneaker,Bag,Sneaker,Ankle boot,Sneaker,Sneaker
+1433,array[1433],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1434,array[1434],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1444,array[1444],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1453,array[1453],Pullover,Shirt,Shirt,Pullover,Shirt,Pullover,Shirt
+1463,array[1463],Bag,T-shirt/top,Bag,Bag,Bag,Bag,Bag
+1465,array[1465],Sneaker,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+1467,array[1467],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1468,array[1468],Sneaker,Sandal,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1470,array[1470],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1472,array[1472],Pullover,Coat,Pullover,Coat,Pullover,Coat,Coat
+1474,array[1474],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1488,array[1488],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1491,array[1491],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1505,array[1505],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1506,array[1506],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1507,array[1507],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1508,array[1508],Dress,Dress,T-shirt/top,T-shirt/top,T-shirt/top,Dress,Dress
+1512,array[1512],Trouser,Trouser,Trouser,T-shirt/top,T-shirt/top,Shirt,Trouser
+1514,array[1514],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1517,array[1517],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1519,array[1519],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1529,array[1529],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1537,array[1537],Ankle boot,Ankle boot,Sneaker,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1538,array[1538],Pullover,Coat,Shirt,Coat,Coat,Shirt,Shirt
+1539,array[1539],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1542,array[1542],Shirt,Shirt,Pullover,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+1546,array[1546],Shirt,Dress,Ankle boot,Shirt,Shirt,Shirt,Shirt
+1548,array[1548],Coat,Coat,Pullover,Shirt,Shirt,Coat,Coat
+1558,array[1558],T-shirt/top,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1566,array[1566],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1570,array[1570],Shirt,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+1571,array[1571],Coat,Coat,Trouser,Dress,Dress,Trouser,Coat
+1582,array[1582],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1587,array[1587],Dress,Shirt,T-shirt/top,Shirt,Shirt,Shirt,Shirt
+1592,array[1592],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1594,array[1594],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+1596,array[1596],Sandal,Bag,Sneaker,Sandal,Bag,Bag,Bag
+1597,array[1597],Pullover,Shirt,Coat,Pullover,Pullover,Pullover,Shirt
+1606,array[1606],T-shirt/top,Pullover,T-shirt/top,T-shirt/top,T-shirt/top,Pullover,T-shirt/top
+1609,array[1609],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1618,array[1618],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1624,array[1624],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1626,array[1626],Dress,Dress,Coat,Dress,Dress,Coat,Dress
+1628,array[1628],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1630,array[1630],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1639,array[1639],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1640,array[1640],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1642,array[1642],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1650,array[1650],Pullover,Pullover,Coat,Pullover,Pullover,Pullover,Pullover
+1659,array[1659],Ankle boot,Sandal,Ankle boot,Sneaker,Sandal,Sandal,Ankle boot
+1662,array[1662],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1672,array[1672],Shirt,Shirt,Dress,T-shirt/top,Dress,Shirt,Shirt
+1673,array[1673],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+1676,array[1676],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1677,array[1677],Trouser,Trouser,Trouser,Dress,Dress,Trouser,Dress
+1682,array[1682],Pullover,Coat,Pullover,Coat,Coat,Shirt,Shirt
+1683,array[1683],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1692,array[1692],Dress,Pullover,Dress,Dress,Dress,Pullover,Dress
+1699,array[1699],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1701,array[1701],T-shirt/top,Shirt,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top
+1710,array[1710],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1712,array[1712],Sandal,Ankle boot,Sneaker,Ankle boot,Ankle boot,Sandal,Sandal
+1713,array[1713],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1719,array[1719],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1722,array[1722],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1725,array[1725],Coat,Shirt,Coat,Coat,Shirt,Shirt,Shirt
+1727,array[1727],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1733,array[1733],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1735,array[1735],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+1739,array[1739],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1740,array[1740],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1743,array[1743],Dress,Dress,T-shirt/top,Dress,Dress,Dress,Dress
+1756,array[1756],Sneaker,Sneaker,Sandal,Sneaker,Sneaker,Sandal,Sandal
+1761,array[1761],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+1766,array[1766],Coat,Coat,Pullover,Pullover,Coat,Coat,Coat
+1767,array[1767],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+1770,array[1770],T-shirt/top,T-shirt/top,T-shirt/top,Dress,Dress,T-shirt/top,T-shirt/top
+1773,array[1773],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1779,array[1779],Trouser,Trouser,T-shirt/top,Trouser,Trouser,Trouser,Trouser
+1785,array[1785],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+1793,array[1793],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1798,array[1798],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1801,array[1801],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+1804,array[1804],T-shirt/top,T-shirt/top,T-shirt/top,Shirt,Shirt,Shirt,Shirt
+1821,array[1821],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1835,array[1835],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+1839,array[1839],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+1845,array[1845],Coat,Shirt,Coat,Shirt,Shirt,Shirt,Shirt
+1848,array[1848],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1850,array[1850],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1856,array[1856],Sandal,Sneaker,Sandal,Sandal,Sneaker,Sneaker,Sandal
+1858,array[1858],Bag,Dress,Ankle boot,Bag,Bag,Bag,Bag
+1873,array[1873],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1876,array[1876],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1878,array[1878],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+1879,array[1879],Dress,T-shirt/top,Trouser,Dress,Dress,Dress,Dress
+1882,array[1882],Shirt,T-shirt/top,T-shirt/top,Dress,Dress,Dress,T-shirt/top
+1889,array[1889],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+1890,array[1890],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+1893,array[1893],Pullover,Coat,Coat,Coat,Coat,Pullover,Pullover
+1899,array[1899],Pullover,Coat,Coat,Coat,Coat,Pullover,Pullover
+1904,array[1904],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1907,array[1907],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1910,array[1910],Shirt,Shirt,Coat,Shirt,Shirt,Shirt,Shirt
+1921,array[1921],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1924,array[1924],Coat,Coat,Coat,Coat,Shirt,Shirt,Shirt
+1932,array[1932],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+1935,array[1935],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+1939,array[1939],T-shirt/top,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+1940,array[1940],Bag,Dress,Ankle boot,Bag,Dress,Dress,Dress
+1942,array[1942],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+1944,array[1944],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1952,array[1952],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+1957,array[1957],Pullover,Pullover,Coat,Pullover,Pullover,Pullover,Pullover
+1966,array[1966],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+1993,array[1993],T-shirt/top,T-shirt/top,Dress,Dress,Dress,Dress,Dress
+2005,array[2005],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2008,array[2008],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2014,array[2014],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2016,array[2016],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+2022,array[2022],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2023,array[2023],Ankle boot,Bag,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2030,array[2030],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2034,array[2034],Shirt,T-shirt/top,Dress,Dress,Dress,T-shirt/top,Dress
+2036,array[2036],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2037,array[2037],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2062,array[2062],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+2074,array[2074],Dress,Dress,Shirt,Dress,Dress,Dress,Dress
+2078,array[2078],Sneaker,Sneaker,Ankle boot,Ankle boot,Ankle boot,Sneaker,Sneaker
+2084,array[2084],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2086,array[2086],Pullover,Shirt,Pullover,Pullover,Pullover,Pullover,Pullover
+2090,array[2090],Shirt,T-shirt/top,T-shirt/top,Shirt,Shirt,T-shirt/top,T-shirt/top
+2095,array[2095],Shirt,T-shirt/top,Shirt,Shirt,Shirt,Shirt,Shirt
+2099,array[2099],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2104,array[2104],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2121,array[2121],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2128,array[2128],Shirt,Shirt,Shirt,Shirt,Shirt,Shirt,Shirt
+2131,array[2131],Coat,Dress,Pullover,Dress,Dress,Dress,Dress
+2135,array[2135],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2138,array[2138],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+2142,array[2142],Dress,T-shirt/top,Coat,Dress,Dress,Dress,Dress
+2143,array[2143],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2144,array[2144],Pullover,T-shirt/top,T-shirt/top,Shirt,Bag,Shirt,Pullover
+2147,array[2147],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2149,array[2149],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2152,array[2152],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2161,array[2161],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2165,array[2165],Sneaker,Sneaker,Ankle boot,Sneaker,Sneaker,Sneaker,Sneaker
+2168,array[2168],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2169,array[2169],Pullover,Pullover,Shirt,Pullover,Pullover,Pullover,Pullover
+2172,array[2172],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2176,array[2176],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2190,array[2190],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2195,array[2195],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2198,array[2198],Coat,Pullover,Coat,Coat,Coat,Coat,Coat
+2205,array[2205],Shirt,T-shirt/top,Bag,Bag,Bag,T-shirt/top,T-shirt/top
+2208,array[2208],Bag,Shirt,Bag,Bag,Bag,Bag,Bag
+2210,array[2210],Dress,Dress,Dress,Dress,Dress,Coat,Dress
+2216,array[2216],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2217,array[2217],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2221,array[2221],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2225,array[2225],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,Dress,T-shirt/top,T-shirt/top
+2229,array[2229],Pullover,Coat,Coat,Coat,Coat,Coat,Shirt
+2231,array[2231],Shirt,Shirt,T-shirt/top,Shirt,T-shirt/top,Shirt,T-shirt/top
+2239,array[2239],Ankle boot,Ankle boot,Bag,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2240,array[2240],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2255,array[2255],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2256,array[2256],Sneaker,Ankle boot,Sandal,Sandal,Ankle boot,Ankle boot,Sandal
+2259,array[2259],Coat,Pullover,Bag,Shirt,Shirt,Coat,Shirt
+2265,array[2265],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2269,array[2269],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2281,array[2281],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2286,array[2286],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2295,array[2295],Dress,Pullover,Pullover,Pullover,Shirt,Pullover,Shirt
+2297,array[2297],Pullover,Shirt,Coat,Pullover,Pullover,Coat,Shirt
+2315,array[2315],Coat,Coat,Pullover,Coat,Coat,Coat,Coat
+2317,array[2317],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2324,array[2324],Dress,Coat,Dress,Dress,Dress,Dress,Dress
+2327,array[2327],Dress,T-shirt/top,Dress,Dress,Dress,Dress,Dress
+2331,array[2331],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2332,array[2332],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2340,array[2340],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2342,array[2342],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2350,array[2350],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2368,array[2368],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2377,array[2377],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2379,array[2379],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2381,array[2381],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+2384,array[2384],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2390,array[2390],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2397,array[2397],T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2398,array[2398],Trouser,T-shirt/top,Trouser,Trouser,Trouser,Trouser,Trouser
+2408,array[2408],Pullover,T-shirt/top,Pullover,Bag,Bag,Shirt,Coat
+2412,array[2412],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,Shirt
+2416,array[2416],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2417,array[2417],Shirt,Pullover,Trouser,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2418,array[2418],Pullover,Trouser,Pullover,Shirt,Shirt,Shirt,Coat
+2419,array[2419],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2425,array[2425],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2447,array[2447],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2450,array[2450],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Coat
+2452,array[2452],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2460,array[2460],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2462,array[2462],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2466,array[2466],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2467,array[2467],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+2472,array[2472],Coat,Shirt,Coat,Coat,Coat,Shirt,Shirt
+2483,array[2483],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2490,array[2490],Shirt,Coat,Shirt,Coat,Coat,Coat,Coat
+2495,array[2495],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2498,array[2498],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2502,array[2502],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2513,array[2513],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2519,array[2519],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2522,array[2522],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2542,array[2542],Sandal,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sandal
+2544,array[2544],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2564,array[2564],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2567,array[2567],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2568,array[2568],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2569,array[2569],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2570,array[2570],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2572,array[2572],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2574,array[2574],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2578,array[2578],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2579,array[2579],Shirt,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+2589,array[2589],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2593,array[2593],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2594,array[2594],T-shirt/top,T-shirt/top,Shirt,Shirt,T-shirt/top,T-shirt/top,Shirt
+2597,array[2597],Sandal,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2601,array[2601],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2605,array[2605],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2606,array[2606],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2613,array[2613],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2615,array[2615],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2622,array[2622],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2627,array[2627],Ankle boot,Sandal,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2636,array[2636],Dress,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2640,array[2640],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2643,array[2643],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2646,array[2646],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2651,array[2651],Dress,Shirt,Shirt,Dress,Dress,Dress,Dress
+2665,array[2665],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2676,array[2676],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2684,array[2684],Trouser,Trouser,Shirt,Trouser,Trouser,Trouser,Trouser
+2688,array[2688],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2695,array[2695],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2698,array[2698],T-shirt/top,Dress,Dress,Shirt,T-shirt/top,T-shirt/top,T-shirt/top
+2699,array[2699],Coat,Coat,Coat,Coat,Coat,Coat,Shirt
+2704,array[2704],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2710,array[2710],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2716,array[2716],Coat,Pullover,Coat,Pullover,Coat,Pullover,Pullover
+2718,array[2718],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2728,array[2728],T-shirt/top,Bag,Dress,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2742,array[2742],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2745,array[2745],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2747,array[2747],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2755,array[2755],Sneaker,Sneaker,Ankle boot,Sneaker,Sneaker,Sneaker,Sneaker
+2759,array[2759],T-shirt/top,T-shirt/top,Pullover,Dress,Dress,Dress,T-shirt/top
+2762,array[2762],T-shirt/top,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,Shirt,T-shirt/top
+2769,array[2769],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2770,array[2770],Shirt,Shirt,Pullover,Pullover,Pullover,Pullover,Coat
+2779,array[2779],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2784,array[2784],Trouser,Trouser,Trouser,Trouser,Trouser,Trouser,Trouser
+2794,array[2794],Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2797,array[2797],Coat,Shirt,Coat,Coat,Coat,Coat,Coat
+2799,array[2799],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2801,array[2801],Pullover,Pullover,Pullover,Pullover,Shirt,Shirt,Shirt
+2804,array[2804],Bag,Bag,Sneaker,Bag,Bag,Bag,Bag
+2811,array[2811],Dress,T-shirt/top,T-shirt/top,Dress,Dress,Dress,T-shirt/top
+2822,array[2822],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2829,array[2829],Sneaker,Sneaker,Sandal,Sneaker,Sneaker,Sneaker,Sneaker
+2837,array[2837],Sandal,Sandal,Sandal,Sandal,Sandal,Sandal,Sandal
+2840,array[2840],T-shirt/top,Shirt,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,Shirt
+2844,array[2844],Sneaker,Sneaker,Ankle boot,Sneaker,Sneaker,Sneaker,Sneaker
+2845,array[2845],T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2852,array[2852],Ankle boot,Sandal,Ankle boot,Sneaker,Sandal,Sandal,Ankle boot
+2863,array[2863],Bag,Bag,Shirt,Bag,Bag,Bag,Bag
+2868,array[2868],Sneaker,Sneaker,Sandal,Sneaker,Sneaker,Sneaker,Ankle boot
+2870,array[2870],Bag,Bag,Sandal,Bag,Bag,Sandal,Bag
+2872,array[2872],Pullover,Pullover,Pullover,Pullover,Pullover,Pullover,Pullover
+2874,array[2874],Trouser,T-shirt/top,Trouser,Trouser,Trouser,Trouser,Trouser
+2884,array[2884],Bag,Bag,Sandal,Bag,Bag,Bag,Bag
+2890,array[2890],Dress,Dress,Pullover,Coat,Dress,Dress,Dress
+2892,array[2892],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2893,array[2893],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2896,array[2896],Shirt,T-shirt/top,Dress,Dress,Dress,Dress,Dress
+2914,array[2914],Coat,Coat,Coat,Coat,Coat,Coat,Coat
+2923,array[2923],Sandal,Sandal,Trouser,Sandal,Sandal,Sandal,Sandal
+2925,array[2925],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2927,array[2927],T-shirt/top,T-shirt/top,Shirt,T-shirt/top,T-shirt/top,T-shirt/top,T-shirt/top
+2928,array[2928],Shirt,T-shirt/top,Shirt,Shirt,T-shirt/top,Shirt,Shirt
+2949,array[2949],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot
+2956,array[2956],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+2957,array[2957],Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker,Sneaker
+2968,array[2968],T-shirt/top,Shirt,Coat,Shirt,Shirt,Shirt,T-shirt/top
+2971,array[2971],Sandal,Sandal,Sneaker,Sandal,Sandal,Sandal,Sandal
+2978,array[2978],Bag,Bag,Bag,Bag,Bag,Bag,Bag
+2987,array[2987],Ankle boot,Sandal,Sandal,Sandal,Sandal,Sandal,Ankle boot
+2997,array[2997],Dress,Dress,Dress,Dress,Dress,Dress,Dress
+2999,array[2999],Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot,Ankle boot

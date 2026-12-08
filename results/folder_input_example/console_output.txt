@@ -1,0 +1,44 @@
+[ariful_haque_cv_benchmarking] Loading folder dataset ...
+[ariful_haque_cv_benchmarking] 900 valid images, 3 classes, tensor shape (900, 64, 64, 3)
+[ariful_haque_cv_benchmarking] Split 9b41f2872761d48c: 720 train / 180 test
+[ariful_haque_cv_benchmarking] Training Logistic Regression ...
+[ariful_haque_cv_benchmarking] Training Decision Tree ...
+[ariful_haque_cv_benchmarking] Training Random Forest ...
+[ariful_haque_cv_benchmarking] Training SVM ...
+[ariful_haque_cv_benchmarking] Training Neural Network ...
+[ariful_haque_cv_benchmarking] Training Simple CNN ...
+[ariful_haque_cv_benchmarking] Benchmark summary:
+ #               Model   Acc.  Macro Prec.  Macro Rec.  Macro F1  Weighted F1  Train (s)  Infer (ms/img)  Status
+ 1          Simple CNN 0.6000       0.5959      0.6000    0.5963       0.5963    16.3790          1.4371 success
+ 2                 SVM 0.5389       0.5425      0.5389    0.5403       0.5403     3.1187         12.6256 success
+ 3       Random Forest 0.5111       0.5136      0.5111    0.5112       0.5112     2.8923          0.2462 success
+ 4      Neural Network 0.5000       0.5016      0.5000    0.5002       0.5002     2.2731          0.0475 success
+ 5 Logistic Regression 0.4056       0.4150      0.4056    0.4063       0.4063     8.0349          0.0319 success
+ 6       Decision Tree 0.3833       0.3651      0.3833    0.3690       0.3690     4.5809          0.0155 success
+[ariful_haque_cv_benchmarking] Best model: Simple CNN
+[ariful_haque_cv_benchmarking] Outputs written to benchmark_results
+
+=== Dataset ===
+type=folder  images=900  classes=3  color_mode=rgb  tensor shape per image=[64, 64, 3]
+skipped samples: 0
+
+=== Class distribution (full / train / test) ===
+       full  train  test
+cat     300    240    60
+dog     300    240    60
+horse   300    240    60
+
+train=720  test=180  seed=42  split fingerprint=9b41f2872761d48c
+
+=== Benchmark (ranked by Macro F1) ===
+ Rank               Model  Accuracy  Macro Precision  Macro Recall  Macro F1  Weighted F1  Train Time (s)  Inference (ms/img)  Status
+    1          Simple CNN    0.6000           0.5959        0.6000    0.5963       0.5963         16.3790              1.4371 success
+    2                 SVM    0.5389           0.5425        0.5389    0.5403       0.5403          3.1187             12.6256 success
+    3       Random Forest    0.5111           0.5136        0.5111    0.5112       0.5112          2.8923              0.2462 success
+    4      Neural Network    0.5000           0.5016        0.5000    0.5002       0.5002          2.2731              0.0475 success
+    5 Logistic Regression    0.4056           0.4150        0.4056    0.4063       0.4063          8.0349              0.0319 success
+    6       Decision Tree    0.3833           0.3651        0.3833    0.3690       0.3690          4.5809              0.0155 success
+
+Best model: Simple CNN
+
+Outputs: results/folder_input_example/benchmark_results

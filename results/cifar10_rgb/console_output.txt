@@ -1,0 +1,51 @@
+[ariful_haque_cv_benchmarking] Loading csv dataset ...
+[ariful_haque_cv_benchmarking] 3000 valid images, 10 classes, tensor shape (3000, 64, 64, 3)
+[ariful_haque_cv_benchmarking] Split c72dd52aaf02958e: 2400 train / 600 test
+[ariful_haque_cv_benchmarking] Training Logistic Regression ...
+[ariful_haque_cv_benchmarking] Training Decision Tree ...
+[ariful_haque_cv_benchmarking] Training Random Forest ...
+[ariful_haque_cv_benchmarking] Training SVM ...
+[ariful_haque_cv_benchmarking] Training Neural Network ...
+[ariful_haque_cv_benchmarking] Training Simple CNN ...
+[ariful_haque_cv_benchmarking] Benchmark summary:
+ #               Model   Acc.  Macro Prec.  Macro Rec.  Macro F1  Weighted F1  Train (s)  Infer (ms/img)  Status
+ 1                 SVM 0.4117       0.4133      0.4117    0.4081       0.4081    47.5770         45.7543 success
+ 2          Simple CNN 0.4233       0.3998      0.4233    0.4054       0.4054    43.8177          1.2271 success
+ 3       Random Forest 0.3883       0.3832      0.3883    0.3831       0.3831    28.0944          0.1292 success
+ 4      Neural Network 0.3317       0.3329      0.3317    0.3305       0.3305     9.2215          0.0392 success
+ 5       Decision Tree 0.2533       0.2584      0.2533    0.2541       0.2541    23.7572          0.0151 success
+ 6 Logistic Regression 0.2350       0.2411      0.2350    0.2370       0.2370    77.3705          0.0953 success
+[ariful_haque_cv_benchmarking] Best model: SVM
+[ariful_haque_cv_benchmarking] Outputs written to benchmark_results
+
+=== Dataset ===
+type=csv  images=3000  classes=10  color_mode=rgb  tensor shape per image=[64, 64, 3]
+skipped samples: 0
+
+=== Class distribution (full / train / test) ===
+            full  train  test
+airplane     300    240    60
+automobile   300    240    60
+bird         300    240    60
+cat          300    240    60
+deer         300    240    60
+dog          300    240    60
+frog         300    240    60
+horse        300    240    60
+ship         300    240    60
+truck        300    240    60
+
+train=2400  test=600  seed=42  split fingerprint=c72dd52aaf02958e
+
+=== Benchmark (ranked by Macro F1) ===
+ Rank               Model  Accuracy  Macro Precision  Macro Recall  Macro F1  Weighted F1  Train Time (s)  Inference (ms/img)  Status
+    1                 SVM    0.4117           0.4133        0.4117    0.4081       0.4081         47.5770             45.7543 success
+    2          Simple CNN    0.4233           0.3998        0.4233    0.4054       0.4054         43.8177              1.2271 success
+    3       Random Forest    0.3883           0.3832        0.3883    0.3831       0.3831         28.0944              0.1292 success
+    4      Neural Network    0.3317           0.3329        0.3317    0.3305       0.3305          9.2215              0.0392 success
+    5       Decision Tree    0.2533           0.2584        0.2533    0.2541       0.2541         23.7572              0.0151 success
+    6 Logistic Regression    0.2350           0.2411        0.2350    0.2370       0.2370         77.3705              0.0953 success
+
+Best model: SVM
+
+Outputs: results/cifar10_rgb/benchmark_results

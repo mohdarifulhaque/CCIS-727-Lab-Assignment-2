@@ -1,0 +1,44 @@
+[ariful_haque_cv_benchmarking] Loading array dataset ...
+[ariful_haque_cv_benchmarking] 900 valid images, 3 classes, tensor shape (900, 64, 64, 3)
+[ariful_haque_cv_benchmarking] Split c3d49c0e43a99dcb: 720 train / 180 test
+[ariful_haque_cv_benchmarking] Training Logistic Regression ...
+[ariful_haque_cv_benchmarking] Training Decision Tree ...
+[ariful_haque_cv_benchmarking] Training Random Forest ...
+[ariful_haque_cv_benchmarking] Training SVM ...
+[ariful_haque_cv_benchmarking] Training Neural Network ...
+[ariful_haque_cv_benchmarking] Training Simple CNN ...
+[ariful_haque_cv_benchmarking] Benchmark summary:
+ #               Model   Acc.  Macro Prec.  Macro Rec.  Macro F1  Weighted F1  Train (s)  Infer (ms/img)  Status
+ 1       Random Forest 0.9944       0.9945      0.9944    0.9944       0.9944     1.0422          0.3202 success
+ 2          Simple CNN 0.9944       0.9945      0.9944    0.9944       0.9944     7.8471          0.9942 success
+ 3                 SVM 0.9889       0.9889      0.9889    0.9889       0.9889     0.7199          3.0511 success
+ 4 Logistic Regression 0.9889       0.9892      0.9889    0.9889       0.9889     0.5046          0.0827 success
+ 5      Neural Network 0.9778       0.9778      0.9778    0.9777       0.9777     2.7282          0.0533 success
+ 6       Decision Tree 0.9778       0.9783      0.9778    0.9777       0.9777     1.1590          0.0074 success
+[ariful_haque_cv_benchmarking] Best model: Random Forest
+[ariful_haque_cv_benchmarking] Outputs written to benchmark_results
+
+=== Dataset ===
+type=array  images=900  classes=3  color_mode=rgb  tensor shape per image=[64, 64, 3]
+skipped samples: 0
+
+=== Class distribution (full / train / test) ===
+         full  train  test
+Bag       300    240    60
+Sneaker   300    240    60
+Trouser   300    240    60
+
+train=720  test=180  seed=42  split fingerprint=c3d49c0e43a99dcb
+
+=== Benchmark (ranked by Macro F1) ===
+ Rank               Model  Accuracy  Macro Precision  Macro Recall  Macro F1  Weighted F1  Train Time (s)  Inference (ms/img)  Status
+    1       Random Forest    0.9944           0.9945        0.9944    0.9944       0.9944          1.0422              0.3202 success
+    2          Simple CNN    0.9944           0.9945        0.9944    0.9944       0.9944          7.8471              0.9942 success
+    3                 SVM    0.9889           0.9889        0.9889    0.9889       0.9889          0.7199              3.0511 success
+    4 Logistic Regression    0.9889           0.9892        0.9889    0.9889       0.9889          0.5046              0.0827 success
+    5      Neural Network    0.9778           0.9778        0.9778    0.9777       0.9777          2.7282              0.0533 success
+    6       Decision Tree    0.9778           0.9783        0.9778    0.9777       0.9777          1.1590              0.0074 success
+
+Best model: Random Forest
+
+Outputs: results/array_input_example/benchmark_results
